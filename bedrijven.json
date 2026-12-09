@@ -160,6 +160,130 @@
         "https://www.bipt.be/gebruikers/faq/waar-dien-ik-een-klacht-in-over-postdiensten-brief-pers-of-pakket"
       ],
       "gecontroleerd": "2026-12-09"
+    },
+    {
+      "slug": "bol",
+      "naam": "bol",
+      "sector": "Webshops",
+      "telefoon": "+31 30 310 49 95",
+      "uren": [],
+      "tarief": "Nederlands nummer: kijk bij je operator wat bellen kost.",
+      "snelsteWeg": "Kocht je bij een partner van bol? Neem dan eerst contact op met die verkoper. Voor artikelen van bol zelf bel, chat of mail je de klantenservice (klantenservice@bol.com).",
+      "klaarhouden": [
+        "Bestelnummer",
+        "Besteldatum en betaalbewijs",
+        "Naam van de verkoper (de webshop zelf of een partner)",
+        "Foto's bij schade of een verkeerd artikel"
+      ],
+      "formulier": "https://www.bol.com/be/nl/klantenservice/info/bltff3f5084d7326a8e/contact-en-klachten",
+      "formulierTekst": "Contact en klachten bij bol",
+      "ombudsdienst": {
+        "naam": "Europees Centrum voor de Consument België",
+        "telefoon": "02 542 33 46",
+        "email": "",
+        "website": "https://www.eccbe.eu/en/about-ecc/what-ecc-belgium-can-do-for-you/",
+        "uitleg": "Gratis hulp voor wie in België woont en een probleem heeft met een bedrijf uit een ander EU-land. Probeer het eerst met het bedrijf zelf op te lossen. Telefonisch van maandag tot vrijdag van 9u tot 12u30."
+      },
+      "bronnen": [
+        "https://www.bol.com/be/nl/klantenservice/info/bltff3f5084d7326a8e/contact-en-klachten",
+        "https://www.europe-consommateurs.eu/en/who-we-are/about-us/ecc-network/",
+        "https://news.economie.fgov.be/264808-online-aankopen-dit-zijn-je-rechten/"
+      ],
+      "gecontroleerd": "2026-12-09"
+    },
+    {
+      "slug": "coolblue",
+      "naam": "Coolblue",
+      "sector": "Webshops",
+      "telefoon": "03 808 27 00",
+      "uren": [
+        "Maandag tot vrijdag: 8u tot 21u30",
+        "Zaterdag en zondag: 9u tot 21u30",
+        "Op sommige feestdagen gesloten"
+      ],
+      "tarief": "",
+      "snelsteWeg": "Bel de klantenservice, start een chat of mail naar klantenservice@coolblue.be.",
+      "klaarhouden": [
+        "Bestelnummer",
+        "Besteldatum en betaalbewijs",
+        "Naam van de verkoper (de webshop zelf of een partner)",
+        "Foto's bij schade of een verkeerd artikel"
+      ],
+      "formulier": "https://www.coolblue.be/nl/klantenservice/bestellen-contact",
+      "formulierTekst": "Contactpagina van Coolblue",
+      "ombudsdienst": {
+        "naam": "Consumentenombudsdienst",
+        "telefoon": "02 702 52 00",
+        "email": "contact@consumentenombudsdienst.be",
+        "uitleg": "Gratis, voor geschillen met Belgische bedrijven. Probeer het eerst met het bedrijf zelf op te lossen. Telefonisch op kantoordagen van 9u tot 12u."
+      },
+      "bronnen": [
+        "https://www.coolblue.be/nl/klantenservice/bestellen-contact",
+        "https://www.coolblue.be/nl/c/algemenevoorwaarden-lekker-ingewikkeld.html",
+        "https://consumentenombudsdienst.be/contact/"
+      ],
+      "gecontroleerd": "2026-12-09"
+    },
+    {
+      "slug": "zalando",
+      "naam": "Zalando",
+      "sector": "Webshops",
+      "telefoon": "0800 797 34",
+      "uren": [],
+      "tarief": "Gratis vanaf een vaste lijn.",
+      "snelsteWeg": "Log eerst in bij Zalando en open de hulppagina bij je bestelling. Bellen kan op het nummer hieronder, dat Zalando in zijn colofon vermeldt.",
+      "klaarhouden": [
+        "Bestelnummer",
+        "Besteldatum en betaalbewijs",
+        "Naam van de verkoper (de webshop zelf of een partner)",
+        "Foto's bij schade of een verkeerd artikel"
+      ],
+      "formulier": "https://www.zalando.be/zalando-colofon/",
+      "formulierTekst": "Colofon en hulp van Zalando",
+      "ombudsdienst": {
+        "naam": "Europees Centrum voor de Consument België",
+        "telefoon": "02 542 33 46",
+        "email": "",
+        "website": "https://www.eccbe.eu/en/about-ecc/what-ecc-belgium-can-do-for-you/",
+        "uitleg": "Gratis hulp voor wie in België woont en een probleem heeft met een bedrijf uit een ander EU-land. Probeer het eerst met het bedrijf zelf op te lossen. Telefonisch van maandag tot vrijdag van 9u tot 12u30."
+      },
+      "bronnen": [
+        "https://www.zalando.be/zalando-colofon/",
+        "https://www.europe-consommateurs.eu/en/who-we-are/about-us/ecc-network/",
+        "https://news.economie.fgov.be/264808-online-aankopen-dit-zijn-je-rechten/"
+      ],
+      "gecontroleerd": "2026-12-09"
+    },
+    {
+      "slug": "amazon",
+      "naam": "Amazon",
+      "sector": "Webshops",
+      "telefoon": "",
+      "uren": [],
+      "tarief": "",
+      "snelsteWeg": "Verkocht en verzonden door een externe verkoper? Contacteer die via 'Bestellingen'. Anders ga je naar de klantenservice van Amazon en kies je je probleem. Is een pakket van Amazon te laat, meld dat dan binnen 30 dagen na de verwachte bezorgdatum. Let op voor telefoonnummers van andere websites.",
+      "klaarhouden": [
+        "Bestelnummer",
+        "Besteldatum en betaalbewijs",
+        "Naam van de verkoper (de webshop zelf of een partner)",
+        "Foto's bij schade of een verkeerd artikel"
+      ],
+      "formulier": "https://www.amazon.com.be/-/nl/gp/help/customer/display.html?nodeId=GSD587LKW72HKU2V",
+      "formulierTekst": "Klantenservice van Amazon.com.be",
+      "ombudsdienst": {
+        "naam": "Europees Centrum voor de Consument België",
+        "telefoon": "02 542 33 46",
+        "email": "",
+        "website": "https://www.eccbe.eu/en/about-ecc/what-ecc-belgium-can-do-for-you/",
+        "uitleg": "Gratis hulp voor wie in België woont en een probleem heeft met een bedrijf uit een ander EU-land. Probeer het eerst met het bedrijf zelf op te lossen. Telefonisch van maandag tot vrijdag van 9u tot 12u30."
+      },
+      "bronnen": [
+        "https://www.amazon.com.be/-/nl/gp/help/customer/display.html?nodeId=GSD587LKW72HKU2V",
+        "https://www.amazon.com.be/-/nl/gp/help/customer/display.html?nodeId=GL669SSDXFCJ2ZA6",
+        "https://www.europe-consommateurs.eu/en/who-we-are/about-us/ecc-network/",
+        "https://news.economie.fgov.be/264808-online-aankopen-dit-zijn-je-rechten/"
+      ],
+      "gecontroleerd": "2026-12-09"
     }
   ]
 }

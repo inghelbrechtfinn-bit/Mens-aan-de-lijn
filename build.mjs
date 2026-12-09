@@ -6,7 +6,7 @@ const basis = site.url.replace(/\/$/, "");
 const esc = (s = "") => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const datum = (d) => new Date(d).toLocaleDateString("nl-BE", { day: "numeric", month: "long", year: "numeric" });
 const lijst = (items) => `<ul>${items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>`;
-const tel = (n) => `<a class="knop" href="tel:+32${n.replace(/\D/g, "").slice(1)}">Bel ${esc(n)}</a>`;
+const tel = (n) => `<a class="knop" href="tel:${n.startsWith("+") ? "+" + n.replace(/\D/g, "") : "+32" + n.replace(/\D/g, "").slice(1)}">Bel ${esc(n)}</a>`;
 
 const css = `
 :root{--tekst:#16202a;--zacht:#5b6875;--vlak:#fff;--achter:#f4f5f2;--accent:#0b6b50}
@@ -50,7 +50,7 @@ for (const b of bedrijven) {
   const brief = `Beste,
 
 Ik heb een klacht over [wat er misging] van [datum].
-Referentie: [trackingnummer of klantnummer]
+Referentie: [bestelnummer, trackingnummer of klantnummer]
 
 Wat er gebeurde: [kort en feitelijk]
 Wat ik al deed: [datum en manier van eerder contact]
@@ -72,7 +72,7 @@ ${b.telefoon ? `<p>${tel(b.telefoon)}</p>` : ""}${b.tarief ? `<p class="klein">$
 <section><h2>3. Zet het op papier</h2><textarea id="brief" rows="15">${esc(brief)}</textarea>
 <p><button class="knop" onclick="navigator.clipboard.writeText(document.getElementById('brief').value).then(()=>this.textContent='Gekopieerd')">Kopieer de brief</button></p></section>
 <section><h2>4. Nog geen oplossing?</h2><p><strong>${esc(o.naam)}</strong><br>${esc(o.uitleg)}</p>
-<p>${esc(o.telefoon)} · <a href="mailto:${esc(o.email)}">${esc(o.email)}</a></p></section>
+<p>${esc(o.telefoon)}${o.email ? ` · <a href="mailto:${esc(o.email)}">${esc(o.email)}</a>` : ""}${o.website ? ` · <a href="${esc(o.website)}" rel="nofollow">Website</a>` : ""}</p></section>
 <p class="klein">Gecontroleerd op ${datum(b.gecontroleerd)}. Bronnen: ${b.bronnen.map((u, i) => `<a href="${esc(u)}" rel="nofollow">${i + 1}</a>`).join(" ")}</p>`
   ));
 }
