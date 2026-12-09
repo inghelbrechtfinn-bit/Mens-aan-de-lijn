@@ -60,7 +60,7 @@ for (const b of bedrijven) {
   const brief = `Beste,
 
 Ik heb een klacht over [wat er misging] van [datum].
-Referentie: [bestelnummer, trackingnummer of klantnummer]
+Referentie: [bestelnummer, trackingnummer, klantnummer of boekingscode]
 
 Wat er gebeurde: [kort en feitelijk]
 Wat ik al deed: [datum en manier van eerder contact]

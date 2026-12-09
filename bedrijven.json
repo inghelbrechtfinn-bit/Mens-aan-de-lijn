@@ -418,6 +418,234 @@
         "https://www.ombudsmantelecom.be/nl/een-klacht-indienen/hoe-klacht-indienen/"
       ],
       "gecontroleerd": "2026-12-09"
+    },
+    {
+      "slug": "engie",
+      "naam": "Engie",
+      "sector": "Energie",
+      "telefoon": "078 35 33 33",
+      "uren": [
+        "Maandag tot vrijdag: 8u tot 18u"
+      ],
+      "tarief": "078-nummer: kijk bij je operator wat bellen kost.",
+      "snelsteWeg": "Bel de klantendienst of gebruik de livechat.",
+      "klaarhouden": [
+        "Klantnummer",
+        "EAN-code van je aansluiting",
+        "De factuur waarover het gaat",
+        "Meterstanden en datum"
+      ],
+      "formulier": "https://www.engie.be/nl/support/faq/contact-ENGIE/",
+      "formulierTekst": "Contactuitleg van Engie",
+      "ombudsdienst": {
+        "naam": "Ombudsdienst voor Energie",
+        "telefoon": "02 211 10 60",
+        "email": "",
+        "uitleg": "Gratis. Probeer het eerst met je leverancier op te lossen en hou daar bewijs van bij. Dien je klacht in via de website, niet via e-mail. Telefonisch op werkdagen van 9u tot 12u en van 13u tot 16u.",
+        "website": "https://www.ombudsenergie.be/nl/contact"
+      },
+      "bronnen": [
+        "https://www.engie.be/nl/support/faq/contact-ENGIE/",
+        "https://engie.be/contact?amp=&amp=",
+        "https://www.ombudsenergie.be/nl/contact",
+        "https://www.ombudsenergie.be/nl/missie"
+      ],
+      "gecontroleerd": "2026-12-10"
+    },
+    {
+      "slug": "luminus",
+      "naam": "Luminus",
+      "sector": "Energie",
+      "telefoon": "078 150 210",
+      "uren": [
+        "Maandag tot vrijdag: 8u tot 18u"
+      ],
+      "tarief": "Zonaal tarief",
+      "snelsteWeg": "Bel de klantendienst, chat of gebruik het formulier.",
+      "klaarhouden": [
+        "Klantnummer",
+        "EAN-code van je aansluiting",
+        "De factuur waarover het gaat",
+        "Meterstanden en datum"
+      ],
+      "formulier": "https://www.luminus.be/nl/prive/een-klacht-melden/",
+      "formulierTekst": "Klacht melden bij Luminus",
+      "ombudsdienst": {
+        "naam": "Ombudsdienst voor Energie",
+        "telefoon": "02 211 10 60",
+        "email": "",
+        "uitleg": "Gratis. Probeer het eerst met je leverancier op te lossen en hou daar bewijs van bij. Dien je klacht in via de website, niet via e-mail. Telefonisch op werkdagen van 9u tot 12u en van 13u tot 16u.",
+        "website": "https://www.ombudsenergie.be/nl/contact"
+      },
+      "bronnen": [
+        "https://www.luminus.be/nl/prive/een-klacht-melden/",
+        "https://www.ombudsenergie.be/nl/contact",
+        "https://www.ombudsenergie.be/nl/missie"
+      ],
+      "gecontroleerd": "2026-12-10"
+    },
+    {
+      "slug": "totalenergies",
+      "naam": "TotalEnergies",
+      "sector": "Energie",
+      "telefoon": "02 486 22 00",
+      "uren": [
+        "Maandag tot vrijdag: 8u tot 19u",
+        "Zaterdag: 9u tot 14u"
+      ],
+      "tarief": "",
+      "snelsteWeg": "Bel de klantendienst, chat of gebruik het contactformulier. Op een andere pagina noemt TotalEnergies ook het nummer 011 49 49 48.",
+      "klaarhouden": [
+        "Klantnummer",
+        "EAN-code van je aansluiting",
+        "De factuur waarover het gaat",
+        "Meterstanden en datum"
+      ],
+      "formulier": "https://totalenergies.be/nl/particulieren/ombudsdienst",
+      "formulierTekst": "Klachtenuitleg van TotalEnergies",
+      "ombudsdienst": {
+        "naam": "Ombudsdienst voor Energie",
+        "telefoon": "02 211 10 60",
+        "email": "",
+        "uitleg": "Gratis. Probeer het eerst met je leverancier op te lossen en hou daar bewijs van bij. Dien je klacht in via de website, niet via e-mail. Telefonisch op werkdagen van 9u tot 12u en van 13u tot 16u.",
+        "website": "https://www.ombudsenergie.be/nl/contact"
+      },
+      "bronnen": [
+        "https://totalenergies.be/nl/particulieren/hulp-en-contact/veelgestelde-vragen/mijn-contract/mijn-huidig-contract/heb-je-een-vraag-of-klacht",
+        "https://totalenergies.be/nl/particulieren/ombudsdienst",
+        "https://www.ombudsenergie.be/nl/contact",
+        "https://www.ombudsenergie.be/nl/missie"
+      ],
+      "gecontroleerd": "2026-12-10"
+    },
+    {
+      "slug": "eneco",
+      "naam": "Eneco",
+      "sector": "Energie",
+      "telefoon": "015 25 66 66",
+      "uren": [
+        "Maandag tot vrijdag: 8u tot 18u"
+      ],
+      "tarief": "Vragen over je factuur: 015 25 66 77.",
+      "snelsteWeg": "Bel de klantendienst of mail naar service@eneco.com.",
+      "klaarhouden": [
+        "Klantnummer",
+        "EAN-code van je aansluiting",
+        "De factuur waarover het gaat",
+        "Meterstanden en datum"
+      ],
+      "formulier": "https://eneco.be/nl/contact",
+      "formulierTekst": "Contactpagina van Eneco",
+      "ombudsdienst": {
+        "naam": "Ombudsdienst voor Energie",
+        "telefoon": "02 211 10 60",
+        "email": "",
+        "uitleg": "Gratis. Probeer het eerst met je leverancier op te lossen en hou daar bewijs van bij. Dien je klacht in via de website, niet via e-mail. Telefonisch op werkdagen van 9u tot 12u en van 13u tot 16u.",
+        "website": "https://www.ombudsenergie.be/nl/contact"
+      },
+      "bronnen": [
+        "https://cdn.eneco.be/downloads/nl/general/vw/algemene-voorwaarden.pdf",
+        "https://mit.eneco.be/nl/b2c/contact",
+        "https://www.ombudsenergie.be/nl/contact",
+        "https://www.ombudsenergie.be/nl/missie"
+      ],
+      "gecontroleerd": "2026-12-10"
+    },
+    {
+      "slug": "nmbs",
+      "naam": "NMBS",
+      "sector": "Reizen",
+      "telefoon": "02 607 30 00",
+      "uren": [
+        "Elke dag: 7u tot 21u30"
+      ],
+      "tarief": "",
+      "snelsteWeg": "Voor een snelle vraag bel je. Voor een klacht, terugbetaling of compensatie gebruik je het contactformulier, zodat je een schriftelijk spoor hebt.",
+      "klaarhouden": [
+        "Ticket of abonnementsnummer",
+        "Datum, uur en traject",
+        "Duur van de vertraging",
+        "Bonnetjes van extra kosten"
+      ],
+      "formulier": "https://www.belgiantrain.be/nl/support/faq/faq-claims/faq-remarks-complaints",
+      "formulierTekst": "Opmerkingen en klachten bij NMBS",
+      "ombudsdienst": {
+        "naam": "Ombudsdienst voor de treinreizigers",
+        "telefoon": "0800 25 095",
+        "email": "klachten@ombudsrail.be",
+        "uitleg": "Gratis. Dien eerst een klacht in bij de spoorwegmaatschappij. Bereikbaar van maandag tot vrijdag van 9u tot 17u."
+      },
+      "bronnen": [
+        "https://www.belgiantrain.be/nl/support/faq/faq-claims/faq-remarks-complaints",
+        "https://www.belgiantrain.be/nl/support/customer-service/contact-center-schedule",
+        "https://www.ombudsrail.be/nl/i-have-a-question"
+      ],
+      "gecontroleerd": "2026-12-10"
+    },
+    {
+      "slug": "brussels-airlines",
+      "naam": "Brussels Airlines",
+      "sector": "Reizen",
+      "telefoon": "+32 2 723 23 62",
+      "uren": [
+        "Engels: dag en nacht",
+        "Andere talen: tijdens de kantooruren"
+      ],
+      "tarief": "Problemen met bagage: +32 2 723 23 16, dag en nacht.",
+      "snelsteWeg": "Dien een claim in via het formulier en antwoord later op de bevestigingsmail, zo blijft alles in één dossier. Voor passagiersrechten bij vluchten kun je ook terecht bij de FOD Mobiliteit.",
+      "klaarhouden": [
+        "Boekingscode",
+        "Vluchtnummer en datum",
+        "Boardingpass en ticket",
+        "Bonnetjes van extra kosten"
+      ],
+      "formulier": "https://www.brusselsairlines.com/be/nl/contact.html",
+      "formulierTekst": "Contact en claims bij Brussels Airlines",
+      "ombudsdienst": {
+        "naam": "Consumentenombudsdienst",
+        "telefoon": "02 702 52 00",
+        "email": "contact@consumentenombudsdienst.be",
+        "uitleg": "Gratis, voor geschillen met Belgische bedrijven. Probeer het eerst met het bedrijf zelf op te lossen. Telefonisch op kantoordagen van 9u tot 12u."
+      },
+      "bronnen": [
+        "https://www.brusselsairlines.com/be/nl/contact.html",
+        "https://www.brusselsairlines.com/be/nl/legal-notices/passenger-rights",
+        "https://news.belgium.be/nl/passagiersrechten-geen-lege-doos"
+      ],
+      "gecontroleerd": "2026-12-10",
+      "tip": "Kom je meer dan 3 uur te laat aan op je eindbestemming, dan heb je recht op compensatie, behalve bij buitengewone omstandigheden."
+    },
+    {
+      "slug": "ryanair",
+      "naam": "Ryanair",
+      "sector": "Reizen",
+      "telefoon": "",
+      "uren": [],
+      "tarief": "",
+      "snelsteWeg": "Gebruik het klachtenformulier. Voor compensatie of kosten bij vertraging of annulering is er een apart formulier, voor vluchten van de laatste 6 maanden. Geen goed antwoord na 6 weken? Dan kun je voor vluchten van of naar België ook naar de FOD Mobiliteit.",
+      "klaarhouden": [
+        "Boekingscode",
+        "Vluchtnummer en datum",
+        "Boardingpass en ticket",
+        "Bonnetjes van extra kosten"
+      ],
+      "formulier": "https://contactform.ryanair.com/index.php",
+      "formulierTekst": "Klachtenformulier van Ryanair",
+      "ombudsdienst": {
+        "naam": "Europees Centrum voor de Consument België",
+        "telefoon": "02 542 33 46",
+        "email": "",
+        "website": "https://www.eccbe.eu/en/about-ecc/what-ecc-belgium-can-do-for-you/",
+        "uitleg": "Gratis hulp voor wie in België woont en een probleem heeft met een bedrijf uit een ander EU-land. Probeer het eerst met het bedrijf zelf op te lossen. Telefonisch van maandag tot vrijdag van 9u tot 12u30."
+      },
+      "bronnen": [
+        "https://contactform.ryanair.com/index.php",
+        "https://eu261expenseclaim.ryanair.com/",
+        "https://news.belgium.be/nl/passagiersrechten-geen-lege-doos",
+        "https://www.europe-consommateurs.eu/en/who-we-are/about-us/ecc-network/"
+      ],
+      "gecontroleerd": "2026-12-10",
+      "tip": "Je kunt je claim zelf bij Ryanair indienen. Volgens Ryanair ontvang je dan de volledige compensatie waarop je recht hebt, zonder tussenpersoon."
     }
   ]
 }
