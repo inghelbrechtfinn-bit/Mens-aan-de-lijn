@@ -10,10 +10,18 @@
       "naam": "bpost",
       "sector": "Post en pakjes",
       "telefoon": "02 278 51 26",
-      "uren": ["Maandag tot vrijdag: 8u tot 12u30 en 13u tot 18u", "Zaterdag: 9u tot 13u"],
+      "uren": [
+        "Maandag tot vrijdag: 8u tot 12u30 en 13u tot 18u",
+        "Zaterdag: 9u tot 13u"
+      ],
       "tarief": "Zonaal tarief",
       "snelsteWeg": "Gaat het over een verloren, beschadigd of niet bezorgd pakje? Gebruik dan eerst het online formulier bij jouw probleem. Voor andere klachten bel je de klantendienst.",
-      "klaarhouden": ["Trackingnummer of barcode van de zending", "Datum van verzending of verwachte levering", "Bewijs van de waarde (factuur of bestelbevestiging)", "Foto's bij schade"],
+      "klaarhouden": [
+        "Trackingnummer of barcode van de zending",
+        "Datum van verzending of verwachte levering",
+        "Bewijs van de waarde (factuur of bestelbevestiging)",
+        "Foto's bij schade"
+      ],
       "formulier": "https://www.bpost.be/nl/faq/hoe-kan-ik-een-klacht-indienen-bij-bpost",
       "ombudsdienst": {
         "naam": "Ombudsdienst voor de postsector",
@@ -23,6 +31,131 @@
       },
       "bronnen": [
         "https://www.bpost.be/nl/faq/hoe-kan-ik-een-klacht-indienen-bij-bpost",
+        "https://www.ombudsman.be/nl/ombudsmannen/ombudsman-poste",
+        "https://www.bipt.be/gebruikers/faq/waar-dien-ik-een-klacht-in-over-postdiensten-brief-pers-of-pakket"
+      ],
+      "gecontroleerd": "2026-12-09"
+    },
+    {
+      "slug": "postnl",
+      "naam": "PostNL",
+      "sector": "Post en pakjes",
+      "telefoon": "",
+      "uren": [
+        "Telefoon: maandag tot vrijdag van 9u tot 17u",
+        "Chat: maandag tot vrijdag van 8u30 tot 19u, zaterdag van 9u tot 16u"
+      ],
+      "tarief": "",
+      "snelsteWeg": "Wacht je op een pakket uit een webshop? Contacteer eerst de afzender, want die kan een onderzoek laten starten. Wil je PostNL bellen, open dan de contactpagina, klik op 'Contact opnemen' en kies bij de digitale assistent voor 'Bellen'. Na enkele vragen krijg je een referentienummer en een telefoonnummer.",
+      "klaarhouden": [
+        "Trackingnummer van het pakket",
+        "Naam van de webshop of afzender",
+        "Bestelbevestiging of factuur",
+        "Foto's bij schade"
+      ],
+      "formulier": "https://www.postnl.be/contact/postnl-klantenservice/contact-opnemen/",
+      "formulierTekst": "Vraag het telefoonnummer aan bij PostNL",
+      "ombudsdienst": {
+        "naam": "Ombudsdienst voor de postsector",
+        "telefoon": "02 221 02 20",
+        "email": "info@ombudsmanposte.be",
+        "uitleg": "Gratis. Je moet eerst geprobeerd hebben het probleem met het bedrijf zelf op te lossen."
+      },
+      "bronnen": [
+        "https://www.postnl.be/contact/postnl-klantenservice/contact-opnemen/",
+        "https://www.postnl.be/contact/probleem-of-klacht/niets-ontvangen/bezorgd-niets-ontvangen/",
+        "https://www.ombudsman.be/nl/ombudsmannen/ombudsman-poste",
+        "https://www.bipt.be/gebruikers/faq/waar-dien-ik-een-klacht-in-over-postdiensten-brief-pers-of-pakket"
+      ],
+      "gecontroleerd": "2026-12-09"
+    },
+    {
+      "slug": "dpd",
+      "naam": "DPD",
+      "sector": "Post en pakjes",
+      "telefoon": "070 222 222",
+      "uren": [
+        "Maandag tot vrijdag: 8u tot 18u, niet op feestdagen"
+      ],
+      "tarief": "Betaalnummer: 0,30 euro per minuut",
+      "snelsteWeg": "Contacteer eerst de webshop of afzender: die is klant bij DPD en kan een dossier openen, zo word je vaak sneller geholpen. Lukt dat niet, gebruik dan het gratis online formulier. Bellen kan ook, maar dat is betalend.",
+      "klaarhouden": [
+        "Trackingnummer van het pakket",
+        "Naam van de webshop of afzender",
+        "Bestelbevestiging of factuur",
+        "Foto's bij schade"
+      ],
+      "formulier": "https://www.dpd.com/be/nl/contact/",
+      "formulierTekst": "Contactpagina van DPD",
+      "ombudsdienst": {
+        "naam": "Ombudsdienst voor de postsector",
+        "telefoon": "02 221 02 20",
+        "email": "info@ombudsmanposte.be",
+        "uitleg": "Gratis. Je moet eerst geprobeerd hebben het probleem met het bedrijf zelf op te lossen."
+      },
+      "bronnen": [
+        "https://www.dpd.com/be/nl/contact/",
+        "https://www.dpd.com/be/en/imprint/",
+        "https://www.ombudsman.be/nl/ombudsmannen/ombudsman-poste",
+        "https://www.bipt.be/gebruikers/faq/waar-dien-ik-een-klacht-in-over-postdiensten-brief-pers-of-pakket"
+      ],
+      "gecontroleerd": "2026-12-09"
+    },
+    {
+      "slug": "gls",
+      "naam": "GLS",
+      "sector": "Post en pakjes",
+      "telefoon": "",
+      "uren": [],
+      "tarief": "",
+      "snelsteWeg": "Is je pakket zoek? Kijk eerst bij de tracking, de buren en op een eventueel bericht in de brievenbus. Gebruik daarna het online contactformulier. Let op: GLS waarschuwt voor valse nummers die zich als GLS voordoen, vaak beginnend met 070 of 090.",
+      "klaarhouden": [
+        "Trackingnummer van het pakket",
+        "Naam van de webshop of afzender",
+        "Bestelbevestiging of factuur",
+        "Foto's bij schade"
+      ],
+      "formulier": "https://gls-group.com/BE/en/contact-center/glsforyou/",
+      "formulierTekst": "Contactcentrum van GLS",
+      "ombudsdienst": {
+        "naam": "Ombudsdienst voor de postsector",
+        "telefoon": "02 221 02 20",
+        "email": "info@ombudsmanposte.be",
+        "uitleg": "Gratis. Je moet eerst geprobeerd hebben het probleem met het bedrijf zelf op te lossen."
+      },
+      "bronnen": [
+        "https://gls-group.com/BE/en/contact-center/glsforyou/",
+        "https://gls-group.com/BE/vl/vragen-antwoorden/",
+        "https://www.ombudsman.be/nl/ombudsmannen/ombudsman-poste",
+        "https://www.bipt.be/gebruikers/faq/waar-dien-ik-een-klacht-in-over-postdiensten-brief-pers-of-pakket"
+      ],
+      "gecontroleerd": "2026-12-09"
+    },
+    {
+      "slug": "dhl",
+      "naam": "DHL eCommerce",
+      "sector": "Post en pakjes",
+      "telefoon": "",
+      "uren": [],
+      "tarief": "",
+      "snelsteWeg": "Is je pakket laat of zoek? Contacteer de afzender, bijvoorbeeld de klantendienst van de webshop. Die kan bij DHL een onderzoek starten. In België worden pakjes voor particulieren meestal door bpost bezorgd. Deze pagina gaat niet over DHL Express.",
+      "klaarhouden": [
+        "Trackingnummer van het pakket",
+        "Naam van de webshop of afzender",
+        "Bestelbevestiging of factuur",
+        "Foto's bij schade"
+      ],
+      "formulier": "https://www.dhlecommerce.be/nl/particulieren/klantendienst",
+      "formulierTekst": "Klantendienst van DHL eCommerce",
+      "ombudsdienst": {
+        "naam": "Ombudsdienst voor de postsector",
+        "telefoon": "02 221 02 20",
+        "email": "info@ombudsmanposte.be",
+        "uitleg": "Gratis. Je moet eerst geprobeerd hebben het probleem met het bedrijf zelf op te lossen."
+      },
+      "bronnen": [
+        "https://www.dhlecommerce.be/nl/particulieren/klantendienst",
+        "https://www.dhlecommerce.be/nl/particulieren/faq/ontvangen",
         "https://www.ombudsman.be/nl/ombudsmannen/ombudsman-poste",
         "https://www.bipt.be/gebruikers/faq/waar-dien-ik-een-klacht-in-over-postdiensten-brief-pers-of-pakket"
       ],

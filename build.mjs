@@ -44,7 +44,7 @@ function schrijf(map, html) {
 rmSync("dist", { recursive: true, force: true });
 
 for (const b of bedrijven) {
-  for (const veld of ["slug", "naam", "telefoon", "bronnen", "gecontroleerd"]) {
+  for (const veld of ["slug", "naam", "formulier", "bronnen", "gecontroleerd"]) {
     if (!b[veld]?.length) throw new Error(`${b.naam || "Onbekend bedrijf"}: veld "${veld}" ontbreekt`);
   }
   const brief = `Beste,
@@ -63,12 +63,11 @@ Met vriendelijke groeten,
   const o = b.ombudsdienst;
   schrijf(`dist/${b.slug}`, pagina(
     `/${b.slug}/`,
-    `${b.naam} klantendienst: telefoonnummer en klacht indienen`,
-    `Zo bereik je ${b.naam}: nummer, openingsuren, wat je klaarhoudt en wat je doet als het niet lukt.`,
-    `<h1>${esc(b.naam)} bereiken: zo krijg je iemand aan de lijn</h1>
-<section><h2>1. Snelste weg</h2><p>${esc(b.snelsteWeg)}</p><p>${tel(b.telefoon)}</p>
-${lijst(b.uren)}<p class="klein">${esc(b.tarief)}</p>
-<p><a href="${esc(b.formulier)}" rel="nofollow">Officiële klachtenpagina van ${esc(b.naam)}</a></p></section>
+    `${b.naam} klantendienst: contact en klacht indienen`,
+    `Zo bereik je ${b.naam}: contactwegen, wat je klaarhoudt en wat je doet als het niet lukt.`,
+    `<h1>${esc(b.naam)} bereiken: zo geraak je geholpen</h1>
+<section><h2>1. Snelste weg</h2><p>${esc(b.snelsteWeg)}</p><p><a href="${esc(b.formulier)}" rel="nofollow">${esc(b.formulierTekst || "Officiële klachtenpagina van " + b.naam)}</a></p>
+${b.telefoon ? `<p>${tel(b.telefoon)}</p>` : ""}${b.tarief ? `<p class="klein">${esc(b.tarief)}</p>` : ""}${b.uren?.length ? lijst(b.uren) : ""}</section>
 <section><h2>2. Hou dit klaar</h2>${lijst(b.klaarhouden)}</section>
 <section><h2>3. Zet het op papier</h2><textarea id="brief" rows="15">${esc(brief)}</textarea>
 <p><button class="knop" onclick="navigator.clipboard.writeText(document.getElementById('brief').value).then(()=>this.textContent='Gekopieerd')">Kopieer de brief</button></p></section>
