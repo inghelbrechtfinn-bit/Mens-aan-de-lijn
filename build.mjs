@@ -87,6 +87,11 @@ ${bedrijven.map((b) => `<a class="kaart" href="/${b.slug}/"><strong>${esc(b.naam
 <script>document.getElementById('zoek').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('.kaart').forEach(k=>k.style.display=k.textContent.toLowerCase().includes(q)?'':'none')})</script>`
 ));
 
+// Bewijs voor Google Search Console dat de site van jou is. Niet verwijderen.
+if (site.googleVerificatie) {
+  writeFileSync(`dist/${site.googleVerificatie}`, `google-site-verification: ${site.googleVerificatie}`);
+}
+
 if (basis) {
   const paden = ["/", ...bedrijven.map((b) => `/${b.slug}/`)];
   writeFileSync("dist/sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${paden.map((p) => `<url><loc>${basis}${p}</loc></url>`).join("")}</urlset>`);

@@ -1,8 +1,9 @@
 {
   "site": {
     "naam": "Mens aan de lijn",
-    "url": "",
-    "email": ""
+    "url": "https://mensaandelijn.netlify.app",
+    "email": "",
+    "googleVerificatie": "googlec930b4a76ae0b5a0.html"
   },
   "bedrijven": [
     {
