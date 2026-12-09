@@ -1,0 +1,32 @@
+{
+  "site": {
+    "naam": "Mens aan de lijn",
+    "url": "",
+    "email": ""
+  },
+  "bedrijven": [
+    {
+      "slug": "bpost",
+      "naam": "bpost",
+      "sector": "Post en pakjes",
+      "telefoon": "02 278 51 26",
+      "uren": ["Maandag tot vrijdag: 8u tot 12u30 en 13u tot 18u", "Zaterdag: 9u tot 13u"],
+      "tarief": "Zonaal tarief",
+      "snelsteWeg": "Gaat het over een verloren, beschadigd of niet bezorgd pakje? Gebruik dan eerst het online formulier bij jouw probleem. Voor andere klachten bel je de klantendienst.",
+      "klaarhouden": ["Trackingnummer of barcode van de zending", "Datum van verzending of verwachte levering", "Bewijs van de waarde (factuur of bestelbevestiging)", "Foto's bij schade"],
+      "formulier": "https://www.bpost.be/nl/faq/hoe-kan-ik-een-klacht-indienen-bij-bpost",
+      "ombudsdienst": {
+        "naam": "Ombudsdienst voor de postsector",
+        "telefoon": "02 221 02 20",
+        "email": "info@ombudsmanposte.be",
+        "uitleg": "Gratis. Je moet eerst geprobeerd hebben het probleem met het bedrijf zelf op te lossen."
+      },
+      "bronnen": [
+        "https://www.bpost.be/nl/faq/hoe-kan-ik-een-klacht-indienen-bij-bpost",
+        "https://www.ombudsman.be/nl/ombudsmannen/ombudsman-poste",
+        "https://www.bipt.be/gebruikers/faq/waar-dien-ik-een-klacht-in-over-postdiensten-brief-pers-of-pakket"
+      ],
+      "gecontroleerd": "2026-12-09"
+    }
+  ]
+}
