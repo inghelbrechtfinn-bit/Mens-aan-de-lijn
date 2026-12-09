@@ -93,7 +93,8 @@ schrijf("dist", pagina(
   `${site.naam}: zo bereik je een bedrijf`,
   "Telefoonnummers, klachtbrieven en ombudsdiensten voor als je een bedrijf niet te pakken krijgt.",
   `<h1>Krijg je een bedrijf niet te pakken?</h1>
-<p>Kies het bedrijf. Je ziet hoe je het bereikt, wat je klaarhoudt en waar je terechtkunt als het niet lukt.</p>
+<p>Mens aan de lijn is een gratis en onafhankelijke gids voor wie in België een bedrijf niet te pakken krijgt.</p>
+<p class="tip"><strong>Zo werkt het:</strong> kies het bedrijf, volg de snelste weg en kopieer de klachtbrief. Lukt het niet, dan zie je welke dienst je verder kan helpen. Op elke pagina staan de bronnen en de datum van de laatste controle.</p>
 <input id="zoek" type="search" placeholder="Typ een bedrijf" aria-label="Zoek een bedrijf">
 ${[...new Set(bedrijven.map((b) => b.sector))].map((sector) => `<div class="groep"><h3>${esc(sector)}</h3><div class="raster">${bedrijven.filter((b) => b.sector === sector).map((b) => `<a class="kaart" href="/${b.slug}/">${esc(b.naam)}</a>`).join("")}</div></div>`).join("")}
 <script>document.getElementById('zoek').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('.groep').forEach(g=>{let n=0;g.querySelectorAll('.kaart').forEach(k=>{const ja=k.textContent.toLowerCase().includes(q);k.style.display=ja?'':'none';if(ja)n++});g.style.display=n?'':'none'})})</script>`
