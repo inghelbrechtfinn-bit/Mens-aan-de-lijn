@@ -285,6 +285,139 @@
         "https://news.economie.fgov.be/264808-online-aankopen-dit-zijn-je-rechten/"
       ],
       "gecontroleerd": "2026-12-09"
+    },
+    {
+      "slug": "proximus",
+      "naam": "Proximus",
+      "sector": "Telecom",
+      "telefoon": "0800 22 800",
+      "uren": [
+        "Maandag tot vrijdag: 8u tot 20u",
+        "Weekend: kijk op de contactpagina"
+      ],
+      "tarief": "Gratis nummer.",
+      "snelsteWeg": "Bel de klantendienst of gebruik de chat. Het is het drukst in de late namiddag, dus bel liefst tussen 10u en 16u.",
+      "tip": "Wettelijk moet de klantendienst van je operator je oproep binnen 2,5 minuten behandelen. Lukt dat niet, dan moet de operator je terugbellen vóór het einde van de volgende werkdag.",
+      "klaarhouden": [
+        "Klantnummer",
+        "Telefoon- of lijnnummer waarover het gaat",
+        "Laatste factuur",
+        "Datum en uur van de storing of van eerder contact"
+      ],
+      "formulier": "https://www.proximus.be/support/nl/id_cr_contact/particulieren/support/contacteer-proximus-klantendienst.html",
+      "formulierTekst": "Contactpagina van Proximus",
+      "ombudsdienst": {
+        "naam": "Ombudsdienst voor telecommunicatie",
+        "telefoon": "02 223 09 09",
+        "email": "klachten@ombudsmantelecom.be",
+        "uitleg": "Gratis. Probeer het eerst met je operator op te lossen. Een klacht moet je schriftelijk indienen, bellen voor advies kan van maandag tot vrijdag van 9u tot 17u."
+      },
+      "bronnen": [
+        "https://www.proximus.be/support/nl/id_cr_contact/particulieren/support/contacteer-proximus-klantendienst.html",
+        "https://www.bipt.be/consumenten/vragen-and-klachten/klachten",
+        "https://www.ombudsmantelecom.be/nl/een-klacht-indienen/hoe-klacht-indienen/"
+      ],
+      "gecontroleerd": "2026-12-09"
+    },
+    {
+      "slug": "telenet",
+      "naam": "Telenet",
+      "sector": "Telecom",
+      "telefoon": "015 66 66 66",
+      "uren": [
+        "Maandag tot vrijdag: 8u tot 20u",
+        "Weekend en feestdagen: andere uren naargelang je vraag"
+      ],
+      "tarief": "",
+      "snelsteWeg": "Bel voor een storing of vraag. Voor een klacht gebruik je het contactformulier of schrijf je naar Telenet, Klantendienst, Liersesteenweg 4, 2800 Mechelen. Vermeld je naam, klantnummer en telefoonnummer.",
+      "tip": "Wettelijk moet de klantendienst van je operator je oproep binnen 2,5 minuten behandelen. Lukt dat niet, dan moet de operator je terugbellen vóór het einde van de volgende werkdag.",
+      "klaarhouden": [
+        "Klantnummer",
+        "Telefoon- of lijnnummer waarover het gaat",
+        "Laatste factuur",
+        "Datum en uur van de storing of van eerder contact"
+      ],
+      "formulier": "https://www2.telenet.be/residential/nl/klantenservice/je-gegevens-aanpassen/je-abonnement/ik-heb-een-klacht-over-telenet.-waar-kan-ik-terecht.html",
+      "formulierTekst": "Klacht indienen bij Telenet",
+      "ombudsdienst": {
+        "naam": "Ombudsdienst voor telecommunicatie",
+        "telefoon": "02 223 09 09",
+        "email": "klachten@ombudsmantelecom.be",
+        "uitleg": "Gratis. Probeer het eerst met je operator op te lossen. Een klacht moet je schriftelijk indienen, bellen voor advies kan van maandag tot vrijdag van 9u tot 17u."
+      },
+      "bronnen": [
+        "https://www2.telenet.be/residential/nl/contact/technische-vraag.html",
+        "https://www2.telenet.be/residential/nl/klantenservice/je-gegevens-aanpassen/je-abonnement/ik-heb-een-klacht-over-telenet.-waar-kan-ik-terecht.html",
+        "https://www.bipt.be/consumenten/vragen-and-klachten/klachten",
+        "https://www.ombudsmantelecom.be/nl/een-klacht-indienen/hoe-klacht-indienen/"
+      ],
+      "gecontroleerd": "2026-12-09"
+    },
+    {
+      "slug": "orange",
+      "naam": "Orange",
+      "sector": "Telecom",
+      "telefoon": "02 745 95 00",
+      "uren": [
+        "Maandag tot zaterdag: 8u tot 20u",
+        "Zondag: 10u tot 18u30"
+      ],
+      "tarief": "Met een Orange-nummer bel je gratis op 5000.",
+      "snelsteWeg": "Bel de klantendienst. Heb je een Orange-nummer, gebruik dan 5000.",
+      "tip": "Wettelijk moet de klantendienst van je operator je oproep binnen 2,5 minuten behandelen. Lukt dat niet, dan moet de operator je terugbellen vóór het einde van de volgende werkdag.",
+      "klaarhouden": [
+        "Klantnummer",
+        "Telefoon- of lijnnummer waarover het gaat",
+        "Laatste factuur",
+        "Datum en uur van de storing of van eerder contact"
+      ],
+      "formulier": "https://www.orange.be/nl/contact",
+      "formulierTekst": "Contactpagina van Orange",
+      "ombudsdienst": {
+        "naam": "Ombudsdienst voor telecommunicatie",
+        "telefoon": "02 223 09 09",
+        "email": "klachten@ombudsmantelecom.be",
+        "uitleg": "Gratis. Probeer het eerst met je operator op te lossen. Een klacht moet je schriftelijk indienen, bellen voor advies kan van maandag tot vrijdag van 9u tot 17u."
+      },
+      "bronnen": [
+        "https://www.orange.be/nl/contact",
+        "https://business.orange.be/nl/premium-numbers/0903-30-734",
+        "https://www.bipt.be/consumenten/vragen-and-klachten/klachten",
+        "https://www.ombudsmantelecom.be/nl/een-klacht-indienen/hoe-klacht-indienen/"
+      ],
+      "gecontroleerd": "2026-12-09"
+    },
+    {
+      "slug": "mobile-vikings",
+      "naam": "Mobile Vikings",
+      "sector": "Telecom",
+      "telefoon": "0456 19 19 76",
+      "uren": [
+        "Maandag tot vrijdag: 8u30 tot 17u"
+      ],
+      "tarief": "Ben je klant, dan bel je gratis op 1976.",
+      "snelsteWeg": "Bel de klantendienst of mail naar info@mobilevikings.be.",
+      "tip": "Wettelijk moet de klantendienst van je operator je oproep binnen 2,5 minuten behandelen. Lukt dat niet, dan moet de operator je terugbellen vóór het einde van de volgende werkdag.",
+      "klaarhouden": [
+        "Klantnummer",
+        "Telefoon- of lijnnummer waarover het gaat",
+        "Laatste factuur",
+        "Datum en uur van de storing of van eerder contact"
+      ],
+      "formulier": "https://support.vikingco.com/hc/nl/articles/212160325-Hoe-contacteer-ik-de-klantendienst-van-Mobile-Vikings-",
+      "formulierTekst": "Contactuitleg van Mobile Vikings",
+      "ombudsdienst": {
+        "naam": "Ombudsdienst voor telecommunicatie",
+        "telefoon": "02 223 09 09",
+        "email": "klachten@ombudsmantelecom.be",
+        "uitleg": "Gratis. Probeer het eerst met je operator op te lossen. Een klacht moet je schriftelijk indienen, bellen voor advies kan van maandag tot vrijdag van 9u tot 17u."
+      },
+      "bronnen": [
+        "https://support.vikingco.com/hc/nl/articles/212160325-Hoe-contacteer-ik-de-klantendienst-van-Mobile-Vikings-",
+        "https://www.bipt.be/consumenten/vragen-and-klachten/klachten",
+        "https://www.ombudsmantelecom.be/nl/een-klacht-indienen/hoe-klacht-indienen/"
+      ],
+      "gecontroleerd": "2026-12-09"
     }
   ]
 }
